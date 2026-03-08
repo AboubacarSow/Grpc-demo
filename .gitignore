@@ -1,0 +1,57 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+
+# JetBrains Rider
+*.sln.iml
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Generated files
+Generated_Code/
+
+# ASP.NET Core
+wwwroot/lib/
+
+# Publish output
+publish/
+
+# Environment variables
+.env
+
+# Test results
+TestResults/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node modules (if frontend added later)
+node_modules/
